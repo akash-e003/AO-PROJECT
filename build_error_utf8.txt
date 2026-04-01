@@ -1,0 +1,69 @@
+﻿flutter : Support for 
+Android x86 targets 
+will be removed in the 
+next stable release 
+after 3.27. See https://
+github.com/flutter/flutt
+er/issues/157543 for 
+details.
+At line:1 char:1
++ flutter build apk 
+--debug > 
+build_error.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo      
+        : NotSpecified: 
+(S    upport for 
+And...43 f    or 
+details.:String) [    
+], RemoteException
+    + 
+FullyQualifiedError    
+Id : NativeCommandErr   
+ or
+ 
+Running Gradle task 'assembleDebug'...                          
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':receive_sharing_i
+ntent:compileDebugKotlin
+'.
+> Inconsistent 
+JVM-target 
+compatibility detected 
+for tasks 'compileDebugJ
+avaWithJavac' (1.8) and 
+'compileDebugKotlin' 
+(21).
+
+  Consider using JVM 
+Toolchain: https://kotl.
+in/gradle/jvm/toolchain
+  Learn more about 
+JVM-target validation: h
+ttps://kotl.in/gradle/jv
+m/target-validation 
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 20s
+Running Gradle task 'assembleDebug'...                             21.0s
+Gradle task 
+assembleDebug failed 
+with exit code 1
